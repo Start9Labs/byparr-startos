@@ -51,9 +51,9 @@ export const configureProxy = sdk.Action.withInput(
   async () => {
     const store = await storeJson.read().once()
     return {
-      proxyServer: store?.proxyServer ?? null,
-      proxyUsername: store?.proxyUsername ?? null,
-      proxyPassword: store?.proxyPassword ?? null,
+      proxyServer: store?.proxyServer || null,
+      proxyUsername: store?.proxyUsername || null,
+      proxyPassword: store?.proxyPassword || null,
     }
   },
   async ({ effects, input }) =>

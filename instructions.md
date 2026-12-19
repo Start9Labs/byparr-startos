@@ -14,7 +14,7 @@ Byparr has no web interface of its own. Opening the API address in a browser sho
 ## Getting set up
 
 1. Start Byparr.
-2. In Prowlarr, run **Connect Apps** and select **Byparr**.
+2. In Prowlarr, run **Connect Byparr**.
 3. In Prowlarr, edit each indexer that fails with a Cloudflare error and add the **byparr** tag. Only tagged indexers go through Byparr.
 4. Make sure Byparr and Prowlarr reach the internet from the same address — see below.
 

@@ -70,7 +70,7 @@ A variable is set only when its value is non-empty, and the username and passwor
 
 ## Dependencies
 
-None. Prowlarr declares Byparr as an optional dependency of its own when Byparr is selected in Prowlarr's **Connect Apps**, and creates its FlareSolverr indexer proxy pointing at Byparr's bridge address.
+None. Prowlarr's **Connect Byparr** action makes Byparr an optional dependency of Prowlarr, which then creates a FlareSolverr indexer proxy named `Byparr` at Byparr's bridge address, and a `byparr` tag. Prowlarr routes only indexers carrying that tag through Byparr.
 
 ## Network Access and Interfaces
 
